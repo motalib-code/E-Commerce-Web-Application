@@ -1,0 +1,21 @@
+{
+  "name": "ecommerce-web-application",
+  "version": "1.0.0",
+  "description": "Premium full-stack E-Commerce web application with product catalog and order tracking",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.2.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^9.1.6"
+  }
+}
